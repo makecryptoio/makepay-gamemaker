@@ -1,0 +1,25 @@
+{
+  "name": "@makepay/gamemaker",
+  "version": "0.1.0",
+  "description": "GameMaker GML helpers and server relay for MakePay checkout links.",
+  "license": "MIT",
+  "type": "module",
+  "main": "server/relay.js",
+  "scripts": {
+    "start": "node server/relay.js",
+    "test": "node --test",
+    "validate": "node scripts/validate.mjs"
+  },
+  "keywords": [
+    "makepay",
+    "gamemaker",
+    "gml",
+    "payments",
+    "webhooks",
+    "games"
+  ],
+  "engines": {
+    "node": ">=20"
+  }
+}
+
